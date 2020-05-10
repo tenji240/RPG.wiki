@@ -1,9 +1,3 @@
 # Characters
 
-Here are the characters we have fleshed out so far
-
-### Zelco
-
-- Protagonist (Male/Female?)
-- Recevies the cursed blade Excaliba (forged by ????? - review history to get a semi-accurate name)
--
+See below for the working copy https://docs.google.com/document/d/1P5Kf3t4osodNYeXcJopCXl0JrPCbvYQyhAJdWbIMs58/edit?usp=sharing
