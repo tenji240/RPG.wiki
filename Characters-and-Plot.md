@@ -26,16 +26,16 @@ Protag is not one that is particularly happy to receive the blade. Circumstances
    - That would imply that both blades(?) show human emotions and must have defined personalities for them to work as part of the story. Ugh more work
  - Considering the more modern timeline, the object does not have to be a traditional sword. 
 
-## Gun/Firearm
+### Gun/Firearm
  - In a game play perspective, it could work. Upgradable bits that replace/fixes parts of corruption that harm the player when using the weapon. But the more the weapon is used, the more it evolves, and the more it needs to be replaced/fixed/upgraded. 
   - Could also implement some sense of balance between power and self harm from using the firearm. Push to Battle Mechanics. 
 
-## Sword/Katana
+### Sword/Katana
  - Fun, high animation usage, but doesn’t quite line up with the modern part of the world. It’s hard to integrate such a traditional weapon in such a modern setting. FFVII did it, but that required a huge sub-plot to support it. 
 It could evolve into different types of swords. That’s fine for an action game. But for an RPG of this scope it doesn’t do enough to really warrant this direction or approach since the battle system won’t support its full potential. 
 
 
-## Knife
+### Knife
  - Good compromise. Not as upgradable/flashy. But a very useful item that fuels the usage of the weapon. Might need to revisit other parts of the weapon design to fully figure it out. Again Battle Mechanics
 
 # Plot
