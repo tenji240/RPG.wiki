@@ -7,7 +7,7 @@ See below for the up to date working copy https://docs.google.com/document/d/1P5
 Here are the characters we have fleshed out so far...
 
 ## Domus/Zelco
-- This is the main protagonist for the game. They’ll be the one receiving the cursed blade Excaliba.
+- This is the main protagonist for the game. They’ll be the one receiving the cursed weapon Excaliba.
 Protag is not one that is particularly happy to receive the blade. Circumstances on how the blade is received still need to be fleshed out.
   - Anyway, the main plot of the story is that the protag has acquired this item, but upon using it almost kills it when using it. When attempting to discard the weapon, they almost die again. 
   - Split:
